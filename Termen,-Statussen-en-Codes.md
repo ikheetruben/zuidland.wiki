@@ -1,3 +1,15 @@
+<strong>Status 1</strong> - Vertrek.<br>
+<strong>Status 2</strong> - Aankomst patiënt.<br>
+<strong>Status 3</strong> - Vertrek patiënt.<br>
+<strong>Status 4</strong> - Aankomst bestemming.<br>
+<strong>Status 5</strong> - Vrij.<br>
+<strong>Status 6</strong> - Op Post / Indienst melden.<br>
+<strong>Status 15</strong> - Tijdelijk buiten dienst.<br>
+<strong>Status 18</strong> - Einde Dienst
+
+
+
+
 <strong>PRIO 1</strong> - Hoogste Prioriteit, gebruik uw geluid en lichtsignalen. <br>
 <strong>PRIO 2</strong> - Gepaste Spoed, met geluid en lichtsignalen.<br>
 <strong>PRIO 3</strong> - Lage Prioriteit, heeft geen spoed en spoed meldingen hebben voorrang.<br>
